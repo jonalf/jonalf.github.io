@@ -124,8 +124,8 @@ class Element {
   }//display
 }//class
 
-let ELEMENT_SIZE = 75;
-let BIG_ELEMENT_SIZE = 400;
+let ELEMENT_SIZE = 50;
+let BIG_ELEMENT_SIZE = 200;
 let SPACING = 5;
 let TABLE_VIEW = 0;
 let ELEMENT_VIEW = 1;
