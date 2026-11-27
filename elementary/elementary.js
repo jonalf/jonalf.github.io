@@ -38,6 +38,7 @@ class Element {
 
     this.display(x-size, y-size/2, size);
     strokeWeight(1);
+    stroke(0);
     //nucleus
     circle(x+size, y, size *.08);
     let shells = int(splitTokens(this.shellConfig, '-'));
