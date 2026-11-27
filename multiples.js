@@ -1,4 +1,4 @@
-var MAX_SIZE = 25;
+var MAX_SIZE = 32;
 
 var makeTable = function(base, prime) {
   var table = document.createElement("table");
