@@ -37,7 +37,7 @@ class Element {
   displayDetail(x, y, size) {
 
     this.display(x-size, y-size/2, size);
-
+    strokeWeight(1);
     //nucleus
     circle(x+size, y, size *.08);
     let shells = int(splitTokens(this.shellConfig, '-'));
@@ -124,8 +124,8 @@ class Element {
   }//display
 }//class
 
-let ELEMENT_SIZE = 50;
-let BIG_ELEMENT_SIZE = 200;
+let ELEMENT_SIZE = 55;
+let BIG_ELEMENT_SIZE = 300;
 let SPACING = 5;
 let TABLE_VIEW = 0;
 let ELEMENT_VIEW = 1;
